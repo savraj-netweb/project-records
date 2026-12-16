@@ -26,12 +26,17 @@
       "date": "",
       "category": "Store",
       "stack": [
-        "Shopify"
+        "Shopify",
+        "Figma"
       ],
       "links": [
         {
           "label": "Live",
           "url": "http://terravantaliving.net/"
+        },
+        {
+          "label": "Figma",
+          "url": "https://www.figma.com/design/rYxVIHFZP8pwa8korVWLkz/Figmas?node-id=2553-2"
         }
       ],
       "notes": ""
@@ -224,12 +229,17 @@
       "date": "",
       "category": "Store",
       "stack": [
-        "Shopify"
+        "Shopify",
+        "Figma"
       ],
       "links": [
         {
           "label": "Live",
           "url": "https://goldenvows.co/"
+        },
+        {
+          "label": "Figma",
+          "url": "https://www.figma.com/design/rYxVIHFZP8pwa8korVWLkz/Figmas?node-id=2356-100"
         }
       ],
       "notes": "Woo → Shopify migration"
@@ -238,17 +248,22 @@
       "id": "m0",
       "title": "antrais.com",
       "client": "Antrais (own)",
-      "status": "In Progress",
+      "status": "Completed",
       "date": "",
       "category": "Website",
       "stack": [
         "WordPress",
-        "Elementor"
+        "Elementor",
+        "Figma"
       ],
       "links": [
         {
           "label": "Live",
           "url": "https://antrais.com/"
+        },
+        {
+          "label": "Figma",
+          "url": "https://www.figma.com/design/2kXxViTKma211L6QMdxLfi/Antrais-Tech"
         }
       ],
       "notes": "Location landing pages"
@@ -311,12 +326,17 @@
       "date": "",
       "category": "Website",
       "stack": [
-        "Squarespace"
+        "Squarespace",
+        "Figma"
       ],
       "links": [
         {
           "label": "Live",
           "url": "https://bardiacharaf.com/"
+        },
+        {
+          "label": "Figma",
+          "url": "https://www.figma.com/design/rYxVIHFZP8pwa8korVWLkz/Figmas?node-id=0-1"
         }
       ],
       "notes": "Musician site build"
@@ -330,12 +350,21 @@
       "category": "Website",
       "stack": [
         "WordPress",
-        "Elementor"
+        "Elementor",
+        "Figma"
       ],
       "links": [
         {
           "label": "Live",
           "url": "https://buildhire.org/"
+        },
+        {
+          "label": "Figma",
+          "url": "https://www.figma.com/design/rYxVIHFZP8pwa8korVWLkz/Figmas?node-id=2747-1830"
+        },
+        {
+          "label": "Figma (new)",
+          "url": "https://www.figma.com/design/rYxVIHFZP8pwa8korVWLkz/Figmas?node-id=2764-4240"
         }
       ],
       "notes": "Custom header/footer CSS"
@@ -368,12 +397,21 @@
       "category": "Website",
       "stack": [
         "WordPress",
-        "ACF"
+        "ACF",
+        "Figma"
       ],
       "links": [
         {
           "label": "Live",
           "url": "https://cantexcc.com/"
+        },
+        {
+          "label": "Figma",
+          "url": "https://www.figma.com/design/rYxVIHFZP8pwa8korVWLkz/Figmas?node-id=2562-2"
+        },
+        {
+          "label": "Figma (Cantex file)",
+          "url": "https://www.figma.com/design/Amo5kIRM1CiBESqu1fuC7Q/Cantex"
         }
       ],
       "notes": "Live + dev environment"
@@ -445,25 +483,29 @@
       "category": "Website",
       "stack": [
         "WordPress",
-        "Elementor"
+        "Elementor",
+        "Figma"
       ],
       "links": [
         {
           "label": "Live",
           "url": "https://crownpoint.ae/"
+        },
+        {
+          "label": "Figma",
+          "url": "https://www.figma.com/design/rYxVIHFZP8pwa8korVWLkz/Figmas?node-id=2196-2"
         }
       ],
       "notes": "Company Profile page"
     },
     {
       "id": "m12",
-      "title": "devqon.ch",
+      "title": "astro.devqon.ch",
       "client": "DevQon",
       "status": "In Progress",
       "date": "",
       "category": "Website",
       "stack": [
-        "WordPress",
         "Astro"
       ],
       "links": [
@@ -482,12 +524,17 @@
       "date": "",
       "category": "Website",
       "stack": [
-        "Webflow"
+        "Webflow",
+        "Figma"
       ],
       "links": [
         {
           "label": "Live",
           "url": "https://eagleeyeathletics.com/"
+        },
+        {
+          "label": "Figma Flyer",
+          "url": "https://www.figma.com/design/JhM2hy4bj07mQVb03W0JIi/Eagle-Eye-Athletics-%E2%80%93-Session-Two-Flyer-Redesign"
         }
       ],
       "notes": "Built from scratch + flyer"
@@ -558,12 +605,17 @@
       "category": "Landing page",
       "stack": [
         "WordPress",
-        "Elementor"
+        "Elementor",
+        "Figma"
       ],
       "links": [
         {
           "label": "Live",
           "url": "https://johnsonadvertising.agency/"
+        },
+        {
+          "label": "Figma",
+          "url": "https://www.figma.com/design/rYxVIHFZP8pwa8korVWLkz/Figmas?node-id=2345-16"
         }
       ],
       "notes": "Via Pedro"
@@ -670,12 +722,17 @@
       "category": "Website",
       "stack": [
         "WordPress",
-        "Elementor"
+        "Elementor",
+        "Figma"
       ],
       "links": [
         {
           "label": "Live",
           "url": "https://oneeyegps.com/premiummce/"
+        },
+        {
+          "label": "Figma",
+          "url": "https://www.figma.com/design/rYxVIHFZP8pwa8korVWLkz/Figmas?node-id=3200-2"
         }
       ],
       "notes": "Company profile page + PDF"
@@ -688,8 +745,7 @@
       "date": "",
       "category": "Website",
       "stack": [
-        "Wix",
-        "Lovable"
+        "Wix"
       ],
       "links": [
         {
@@ -733,6 +789,10 @@
         {
           "label": "Live",
           "url": "https://studioboutique.ch/"
+        },
+        {
+          "label": "Figma",
+          "url": "https://www.figma.com/design/rYxVIHFZP8pwa8korVWLkz/Figmas?node-id=3407-931"
         }
       ],
       "notes": "Via Pedro"
@@ -746,12 +806,17 @@
       "category": "Website",
       "stack": [
         "WordPress",
-        "Elementor"
+        "Elementor",
+        "Figma"
       ],
       "links": [
         {
           "label": "Live",
           "url": "https://sumlingo.com/"
+        },
+        {
+          "label": "Figma",
+          "url": "https://www.figma.com/design/LXRab7uXxfz6gJUBsjNQLP/Sumlingo"
         }
       ],
       "notes": ""
@@ -790,6 +855,10 @@
         {
           "label": "Live",
           "url": "https://traveldoor.ge/"
+        },
+        {
+          "label": "Figma",
+          "url": "https://www.figma.com/design/4eXh1FHFdKhrkxnmwbxgvm/Traveldoor-Website"
         }
       ],
       "notes": ""
@@ -810,6 +879,14 @@
         {
           "label": "Live",
           "url": "https://oneeyegps.com/travotechwordpress/"
+        },
+        {
+          "label": "Figma",
+          "url": "https://www.figma.com/design/rYxVIHFZP8pwa8korVWLkz/Figmas?node-id=2350-55"
+        },
+        {
+          "label": "Figma Logos",
+          "url": "https://www.figma.com/design/O8tGLo1KMzK6WGw4v3cs0p/Travotech-Logos"
         }
       ],
       "notes": ""
@@ -822,12 +899,17 @@
       "date": "",
       "category": "Website",
       "stack": [
-        "Wix"
+        "Wix",
+        "Figma"
       ],
       "links": [
         {
           "label": "Live",
           "url": "https://vogl-mk.ch/"
+        },
+        {
+          "label": "Figma",
+          "url": "https://www.figma.com/design/rYxVIHFZP8pwa8korVWLkz/Figmas?node-id=2918-2"
         }
       ],
       "notes": "Via Pedro, portfolio"
@@ -866,6 +948,10 @@
         {
           "label": "Live",
           "url": "https://weinstaender-design.de/"
+        },
+        {
+          "label": "Figma",
+          "url": "https://www.figma.com/design/rYxVIHFZP8pwa8korVWLkz/Figmas?node-id=2922-2"
         }
       ],
       "notes": "Via Pedro"
@@ -910,5 +996,6 @@
     }
   ],
   "stacks": [],
-  "updated": 1797418000000
+  "updated": 1797420196081,
+  "lock": "b4cbf675e0cef93c58bee30d54f38de9bd989cd0ecb0dcb38e7885d0d8dfa7c0"
 }
