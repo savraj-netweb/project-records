@@ -1,1 +1,914 @@
-{"projects":[],"stacks":[]}
+{
+  "projects": [
+    {
+      "id": "s0",
+      "title": "swedishconfect.com",
+      "client": "Swedish Confectionery Co.",
+      "status": "Completed",
+      "date": "",
+      "category": "Store",
+      "stack": [
+        "Shopify"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://swedishconfect.com/"
+        }
+      ],
+      "notes": "B2B wholesale redesign (draft theme)"
+    },
+    {
+      "id": "s1",
+      "title": "terravantaliving.net",
+      "client": "TerraVanta",
+      "status": "Live",
+      "date": "",
+      "category": "Store",
+      "stack": [
+        "Shopify"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "http://terravantaliving.net/"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "s2",
+      "title": "nova-smart.de",
+      "client": "Nova",
+      "status": "Live",
+      "date": "",
+      "category": "Store",
+      "stack": [
+        "Shopify"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://nova-smart.de/"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "s3",
+      "title": "stonehouse13.com",
+      "client": "Stonehouse 13",
+      "status": "Live",
+      "date": "",
+      "category": "Store",
+      "stack": [
+        "Shopify"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://stonehouse13.com/"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "s4",
+      "title": "itsperfect.ch",
+      "client": "It's Perfect",
+      "status": "Live",
+      "date": "",
+      "category": "Store",
+      "stack": [
+        "Shopify"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://itsperfect.ch/"
+        }
+      ],
+      "notes": "Appstle subscriptions"
+    },
+    {
+      "id": "s5",
+      "title": "loveleenie.com",
+      "client": "Loveleenie",
+      "status": "Live",
+      "date": "",
+      "category": "Store",
+      "stack": [
+        "Shopify"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://loveleenie.com/"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "s6",
+      "title": "shop.kebu-maschinen.ch",
+      "client": "Kebu Baumaschinen",
+      "status": "Live",
+      "date": "",
+      "category": "Store",
+      "stack": [
+        "Shopify"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://shop.kebu-maschinen.ch/"
+        }
+      ],
+      "notes": "Figma design + product import, SEO"
+    },
+    {
+      "id": "s7",
+      "title": "shop.myleomat.ch",
+      "client": "Leomat",
+      "status": "Live",
+      "date": "",
+      "category": "Store",
+      "stack": [
+        "Shopify"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://shop.myleomat.ch/"
+        }
+      ],
+      "notes": "Cart fixes"
+    },
+    {
+      "id": "s8",
+      "title": "shop.bals.ch",
+      "client": "Bals Elektrotechnik",
+      "status": "Live",
+      "date": "",
+      "category": "Store",
+      "stack": [
+        "Shopify"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://shop.bals.ch/"
+        }
+      ],
+      "notes": "Abacus sync, price visibility"
+    },
+    {
+      "id": "s9",
+      "title": "levostore.com",
+      "client": "Levo",
+      "status": "Live",
+      "date": "",
+      "category": "Store",
+      "stack": [
+        "Shopify"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://levostore.com/"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "s10",
+      "title": "provita-usa.com",
+      "client": "Provita",
+      "status": "Live",
+      "date": "",
+      "category": "Store",
+      "stack": [
+        "Shopify"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://provita-usa.com/"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "s11",
+      "title": "table-dappoint.fr",
+      "client": "table-dappoint (via Pedro)",
+      "status": "Live",
+      "date": "",
+      "category": "Store",
+      "stack": [
+        "Shopify"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://table-dappoint.fr/"
+        }
+      ],
+      "notes": "Full theme build"
+    },
+    {
+      "id": "s12",
+      "title": "goldenvows.co",
+      "client": "Nic (via Pedro)",
+      "status": "In Progress",
+      "date": "",
+      "category": "Store",
+      "stack": [
+        "Shopify"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://goldenvows.co/"
+        }
+      ],
+      "notes": "Woo → Shopify migration"
+    },
+    {
+      "id": "m0",
+      "title": "antrais.com",
+      "client": "Antrais (own)",
+      "status": "In Progress",
+      "date": "",
+      "category": "Website",
+      "stack": [
+        "WordPress",
+        "Elementor"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://antrais.com/"
+        }
+      ],
+      "notes": "Location landing pages"
+    },
+    {
+      "id": "m1",
+      "title": "artho-spenglerei.ch",
+      "client": "Artho Bauspenglerei",
+      "status": "Completed",
+      "date": "",
+      "category": "Website",
+      "stack": [
+        "WordPress",
+        "Elementor"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://artho-spenglerei.ch/"
+        }
+      ],
+      "notes": "SEO-audit fixes"
+    },
+    {
+      "id": "m2",
+      "title": "The Atelier by SI Fashion",
+      "client": "SI Fashion (Dubai)",
+      "status": "Completed",
+      "date": "",
+      "category": "Automation",
+      "stack": [
+        "GoHighLevel"
+      ],
+      "links": [],
+      "notes": "GHL email automations + dashboard"
+    },
+    {
+      "id": "m3",
+      "title": "bals.ch (WordPress)",
+      "client": "Bals Elektrotechnik",
+      "status": "In Progress",
+      "date": "",
+      "category": "Website",
+      "stack": [
+        "WordPress"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://bals.ch/"
+        }
+      ],
+      "notes": "Separate from Shopify shop"
+    },
+    {
+      "id": "m4",
+      "title": "bardiacharaf.com",
+      "client": "Bardia Charaf",
+      "status": "In Progress",
+      "date": "",
+      "category": "Website",
+      "stack": [
+        "Squarespace"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://bardiacharaf.com/"
+        }
+      ],
+      "notes": "Musician site build"
+    },
+    {
+      "id": "m5",
+      "title": "buildhire.org",
+      "client": "BuildHire",
+      "status": "Completed",
+      "date": "",
+      "category": "Website",
+      "stack": [
+        "WordPress",
+        "Elementor"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://buildhire.org/"
+        }
+      ],
+      "notes": "Custom header/footer CSS"
+    },
+    {
+      "id": "m6",
+      "title": "canterdabbs.link",
+      "client": "Kenneth L. Dabbs",
+      "status": "In Progress",
+      "date": "",
+      "category": "Website",
+      "stack": [
+        "WordPress",
+        "Elementor"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://canterdabbs.link/"
+        }
+      ],
+      "notes": "Via Pedro"
+    },
+    {
+      "id": "m7",
+      "title": "cantexcc.com",
+      "client": "Cantex Continuing Care Network",
+      "status": "In Progress",
+      "date": "",
+      "category": "Website",
+      "stack": [
+        "WordPress",
+        "ACF"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://cantexcc.com/"
+        }
+      ],
+      "notes": "Live + dev environment"
+    },
+    {
+      "id": "m8",
+      "title": "Cardiance 6-site multisite",
+      "client": "Cardiance Group",
+      "status": "In Progress",
+      "date": "",
+      "category": "Website",
+      "stack": [
+        "WordPress",
+        "Elementor",
+        "Multisite"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://herzkatheteruntersuchung.ch/"
+        }
+      ],
+      "notes": "herzzentrum-liestal, herzkatheter, herzkatheteruntersuchung, koronarangiographie, herzzentrum-schweiz, herzkatheterlabor"
+    },
+    {
+      "id": "m9",
+      "title": "cardiance.com (older multisite)",
+      "client": "Cardiance Group",
+      "status": "In Progress",
+      "date": "",
+      "category": "Website",
+      "stack": [
+        "WordPress",
+        "ACF"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://cardiance.com/"
+        }
+      ],
+      "notes": "Also pfaeffikon + ergolz"
+    },
+    {
+      "id": "m10",
+      "title": "cinnamon.de",
+      "client": "Viola (Fiverr)",
+      "status": "Completed",
+      "date": "",
+      "category": "Website",
+      "stack": [
+        "WordPress",
+        "Elementor"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://cinnamon.de/"
+        }
+      ],
+      "notes": "Via Pedro"
+    },
+    {
+      "id": "m11",
+      "title": "crownpoint.ae",
+      "client": "Crown Point Documents Clearance",
+      "status": "Completed",
+      "date": "",
+      "category": "Website",
+      "stack": [
+        "WordPress",
+        "Elementor"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://crownpoint.ae/"
+        }
+      ],
+      "notes": "Company Profile page"
+    },
+    {
+      "id": "m12",
+      "title": "devqon.ch",
+      "client": "DevQon",
+      "status": "In Progress",
+      "date": "",
+      "category": "Website",
+      "stack": [
+        "WordPress",
+        "Astro"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://devqon.ch/"
+        }
+      ],
+      "notes": "Astro clone: astro.devqon.ch"
+    },
+    {
+      "id": "m13",
+      "title": "eagleeyeathletics.com",
+      "client": "Patrick Friel",
+      "status": "Completed",
+      "date": "",
+      "category": "Website",
+      "stack": [
+        "Webflow"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://eagleeyeathletics.com/"
+        }
+      ],
+      "notes": "Built from scratch + flyer"
+    },
+    {
+      "id": "m14",
+      "title": "fatmakukmen.com",
+      "client": "Fatma Kukmen (Fiverr)",
+      "status": "Completed",
+      "date": "",
+      "category": "Website",
+      "stack": [
+        "WordPress"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://fatmakukmen.com/"
+        }
+      ],
+      "notes": "Blog section + footer fix"
+    },
+    {
+      "id": "m15",
+      "title": "Filtertechnik Schweiz",
+      "client": "Filtertechnik Schweiz",
+      "status": "Completed",
+      "date": "",
+      "category": "Website",
+      "stack": [
+        "WordPress",
+        "Elementor"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://filter.bilbo665.lcube-server.de/"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "m16",
+      "title": "german-bolics.com",
+      "client": "German Bolics",
+      "status": "In Progress",
+      "date": "",
+      "category": "Store",
+      "stack": [
+        "WordPress",
+        "Elementor",
+        "WooCommerce"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://german-bolics.com/"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "m17",
+      "title": "Johnson Advertising",
+      "client": "Johnson Advertising",
+      "status": "In Progress",
+      "date": "",
+      "category": "Landing page",
+      "stack": [
+        "WordPress",
+        "Elementor"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://johnsonadvertising.agency/"
+        }
+      ],
+      "notes": "Via Pedro"
+    },
+    {
+      "id": "m18",
+      "title": "my-control.io",
+      "client": "MyControl",
+      "status": "Completed",
+      "date": "",
+      "category": "Website",
+      "stack": [
+        "WordPress",
+        "Elementor"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://my-control.io/"
+        }
+      ],
+      "notes": "SEO-audit fixes"
+    },
+    {
+      "id": "m19",
+      "title": "mylatherapy.com",
+      "client": "My LA Therapy",
+      "status": "Completed",
+      "date": "",
+      "category": "Website",
+      "stack": [
+        "WordPress"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://mylatherapy.com/"
+        }
+      ],
+      "notes": "Relaunch"
+    },
+    {
+      "id": "m20",
+      "title": "octanemp.com",
+      "client": "Derek (via Sushant)",
+      "status": "In Progress",
+      "date": "",
+      "category": "Store",
+      "stack": [
+        "WordPress",
+        "WooCommerce"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://octanemp.com/"
+        }
+      ],
+      "notes": "The Caretaker comic store"
+    },
+    {
+      "id": "m21",
+      "title": "onlineoptimierung.ch",
+      "client": "OnlineOptimierung",
+      "status": "Completed",
+      "date": "",
+      "category": "Website",
+      "stack": [
+        "WordPress",
+        "Elementor"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://onlineoptimierung.ch/"
+        }
+      ],
+      "notes": "SEO-audit fixes"
+    },
+    {
+      "id": "m22",
+      "title": "Orlando Mobility Scooters",
+      "client": "Orlando Mobility Scooter Rentals",
+      "status": "In Progress",
+      "date": "",
+      "category": "Website",
+      "stack": [
+        "Elementor"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://orlandomobilityscooters.com/"
+        }
+      ],
+      "notes": "Elementor Cloud, via Pedro"
+    },
+    {
+      "id": "m23",
+      "title": "Premium MCE",
+      "client": "Premium MCE (Abu Dhabi)",
+      "status": "Completed",
+      "date": "",
+      "category": "Website",
+      "stack": [
+        "WordPress",
+        "Elementor"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://oneeyegps.com/premiummce/"
+        }
+      ],
+      "notes": "Company profile page + PDF"
+    },
+    {
+      "id": "m24",
+      "title": "restoresoulfulretreats.com",
+      "client": "Trina Stewart",
+      "status": "Completed",
+      "date": "",
+      "category": "Website",
+      "stack": [
+        "Wix",
+        "Lovable"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://restoresoulfulretreats.com/"
+        }
+      ],
+      "notes": "Portfolio case study"
+    },
+    {
+      "id": "m25",
+      "title": "snagadj.com",
+      "client": "bgifford72 (Fiverr)",
+      "status": "In Progress",
+      "date": "",
+      "category": "Website",
+      "stack": [
+        "WordPress",
+        "PHP"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://snagadj.com/"
+        }
+      ],
+      "notes": "Booking plugin fixes"
+    },
+    {
+      "id": "m26",
+      "title": "studioboutique.ch",
+      "client": "Studio Boutique",
+      "status": "In Progress",
+      "date": "",
+      "category": "Store",
+      "stack": [
+        "Shopify",
+        "Figma"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://studioboutique.ch/"
+        }
+      ],
+      "notes": "Via Pedro"
+    },
+    {
+      "id": "m27",
+      "title": "sumlingo.com",
+      "client": "Sumlingo",
+      "status": "Completed",
+      "date": "",
+      "category": "Website",
+      "stack": [
+        "WordPress",
+        "Elementor"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://sumlingo.com/"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "m28",
+      "title": "tapinnov.com",
+      "client": "TAP Innovations",
+      "status": "In Progress",
+      "date": "",
+      "category": "Website",
+      "stack": [
+        "WordPress",
+        "Enfold",
+        "ACF"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://tapinnov.com/"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "m29",
+      "title": "Travel Door",
+      "client": "Travel Door",
+      "status": "In Progress",
+      "date": "",
+      "category": "Design",
+      "stack": [
+        "Figma"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://traveldoor.ge/"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "m30",
+      "title": "Travotech",
+      "client": "Travotech",
+      "status": "In Progress",
+      "date": "",
+      "category": "Website",
+      "stack": [
+        "Figma",
+        "WordPress",
+        "Elementor"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://oneeyegps.com/travotechwordpress/"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "m31",
+      "title": "vogl-mk.ch",
+      "client": "Vogl Marketing & Kommunikation",
+      "status": "Completed",
+      "date": "",
+      "category": "Website",
+      "stack": [
+        "Wix"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://vogl-mk.ch/"
+        }
+      ],
+      "notes": "Via Pedro, portfolio"
+    },
+    {
+      "id": "m32",
+      "title": "weboptimierer.ch",
+      "client": "WebOptimierer",
+      "status": "Completed",
+      "date": "",
+      "category": "Website",
+      "stack": [
+        "WordPress",
+        "Elementor"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://weboptimierer.ch/"
+        }
+      ],
+      "notes": "SEO-audit fixes"
+    },
+    {
+      "id": "m33",
+      "title": "weinstaender-design.de",
+      "client": "Robin",
+      "status": "In Progress",
+      "date": "",
+      "category": "Store",
+      "stack": [
+        "Shopify",
+        "Figma"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://weinstaender-design.de/"
+        }
+      ],
+      "notes": "Via Pedro"
+    },
+    {
+      "id": "m34",
+      "title": "Zmattig AG",
+      "client": "Zmattig AG",
+      "status": "In Progress",
+      "date": "",
+      "category": "Website",
+      "stack": [
+        "WordPress",
+        "Elementor"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://zmattig.bilbo665.lcube-server.de/"
+        }
+      ],
+      "notes": "Also Restaurant Z'Matt"
+    },
+    {
+      "id": "m35",
+      "title": "hofmoritz-zermatt.ch",
+      "client": "Zmattig AG",
+      "status": "In Progress",
+      "date": "",
+      "category": "Website",
+      "stack": [
+        "WordPress",
+        "Elementor"
+      ],
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://hofmoritz-zermatt.ch/"
+        }
+      ],
+      "notes": ""
+    }
+  ],
+  "stacks": [],
+  "updated": 1797418000000
+}
