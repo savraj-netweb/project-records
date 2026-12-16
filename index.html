@@ -52,6 +52,7 @@ body{margin:0}
 .pr .notes{font-size:12.5px;color:var(--muted);margin:0;line-height:1.45}
 .pr .chips{display:flex;flex-wrap:wrap;gap:6px}
 .pr .cfoot{display:flex;align-items:center;gap:8px;margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}
+.pr .cfoot .chips{gap:5px}
 .pr .cfoot .cat{font-size:12px;color:var(--muted);margin-right:auto}
 .pr .modal{position:fixed;inset:0;background:rgba(0,0,0,.65);display:none;align-items:flex-start;justify-content:center;overflow:auto;padding:30px 12px;z-index:20}
 .pr .modal.show{display:flex}
@@ -64,13 +65,29 @@ body{margin:0}
 .pr .empty{color:var(--muted);text-align:center;padding:50px;grid-column:1/-1}
 .pr .note{font-size:12.5px;color:var(--muted)}
 .pr #toast{position:fixed;bottom:20px;right:20px;background:var(--card2);border:1px solid var(--line);padding:11px 15px;border-radius:9px;display:none;z-index:30;font-size:14px}
+
+.pr .tabs{display:flex;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:3px}
+.pr .tab{white-space:nowrap;background:transparent;border:0;color:var(--muted);padding:7px 12px;border-radius:7px;font-size:13px}
+.pr .tab b{font-weight:600;color:var(--text);margin-left:4px}
+.pr .tab.on{background:var(--card2);color:var(--text)}
+.pr .card.sel{border-color:var(--accent);background:#161c2a}
+.pr .cb{width:18px;height:18px;accent-color:var(--accent);margin:2px 0 0;flex-shrink:0;cursor:pointer}
+.pr .flinks{display:flex;gap:6px;flex-wrap:wrap}
+.pr .flink{font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:2px 8px;text-decoration:none}
+.pr .flink:hover{color:var(--text);border-color:#3a4254}
+.pr .notes{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pr .bulk{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--card2);border:1px solid var(--accent);border-radius:12px;padding:8px 10px 8px 16px;display:none;align-items:center;gap:8px;z-index:15;box-shadow:0 10px 30px rgba(0,0,0,.5);flex-wrap:wrap;max-width:calc(100% - 24px)}
+.pr .bulk.show{display:flex}
+.pr .bulk span{font-size:14px;margin-right:6px}
+.pr .bulk .btn{padding:7px 12px;font-size:13px}
+.pr .count{font-size:13px;color:var(--muted);margin:0 0 12px}
 .pr.loading .top,.pr.loading .wrap{visibility:hidden}
 .pr .lock{position:fixed;inset:0;background:var(--bg);display:flex;align-items:center;justify-content:center;z-index:50;padding:20px}
 .pr .lock .box{max-width:380px;text-align:center}
 .pr .lock .fav{margin:0 auto 12px;width:48px;height:48px}
 .pr .lock .btn{width:100%;justify-content:center;margin-top:12px}
 .pr .err{color:var(--danger);font-size:13px;min-height:18px;margin-top:8px}
-@media(max-width:700px){.pr .stats{grid-template-columns:repeat(2,1fr)}.pr .row{grid-template-columns:1fr}.pr h1{width:100%}}
+@media(max-width:700px){.pr .bulk{left:10px;right:10px;transform:none;max-width:none;padding:10px;gap:6px}.pr .bulk span{width:100%}.pr .bulk .btn{flex:1;justify-content:center;padding:8px 6px;font-size:12.5px}.pr .tabs{width:100%;overflow:auto}.pr .bar select{flex:1}.pr .stats{grid-template-columns:repeat(2,1fr)}.pr .row{grid-template-columns:1fr}.pr h1{width:100%}}
 </style>
 </head>
 <body>
@@ -100,14 +117,22 @@ body{margin:0}
 </div></div>
 
 <div class="wrap">
-  <div class="stats" id="stats"></div>
   <div class="bar">
-    <input id="q" placeholder="Search project, client, URL, notes…" oninput="render()">
+    <div class="tabs" id="tabs"></div>
+    <input id="q" placeholder="Search name, client, URL, notes…" oninput="render()">
+    <select id="fStack" onchange="render()"><option value="">All stacks</option></select>
     <select id="fCat" onchange="render()"><option value="">All categories</option></select>
     <select id="sort" onchange="render()"><option value="title">Sort: Name</option><option value="status">Sort: Status</option><option value="date">Sort: Newest</option></select>
   </div>
-  <div class="stackf" id="stackF"></div>
+  <p class="count" id="count"></p>
   <div class="grid" id="list"></div>
+</div>
+<div class="bulk" id="bulk">
+  <span id="selN"></span>
+  <button class="btn" onclick="bulkCopy(false)">Copy site links</button>
+  <button class="btn ghost" onclick="bulkCopy(true)">Copy with Figma</button>
+  <button class="btn ghost" onclick="selAll()">Select all shown</button>
+  <button class="btn ghost" onclick="sel.clear();render()">Clear</button>
 </div>
 
 <div class="modal" id="formModal"><div class="box">
@@ -184,43 +209,46 @@ async function unlock(){
 function relock(){try{sessionStorage.removeItem("pr_ok")}catch(e){}$("lockTitle").textContent="Locked";$("lockText").textContent="Enter password to open Project Records.";$("lock").style.display="flex"}
 
 function render(){
-  const P=data.projects,cnt=s=>P.filter(p=>p.status===s).length;
-  $("stats").innerHTML=[["","All projects",P.length],["Live","Live",cnt("Live")],["In Progress","In progress",cnt("In Progress")],["Completed","Completed",cnt("Completed")]]
-    .map(([k,l,n])=>`<div class="stat ${fStatus===k?"on":""}" onclick="fStatus='${k}';render()"><b>${n}</b><span>${l}</span></div>`).join("");
-  const cats=[...new Set(P.map(p=>p.category).filter(Boolean))].sort(),cc=$("fCat").value;
-  $("fCat").innerHTML='<option value="">All categories</option>'+cats.map(c=>`<option ${c===cc?"selected":""}>${esc(c)}</option>`).join("");
+  const P=data.projects,cnt=st=>st?P.filter(p=>p.status===st).length:P.length;
+  $("tabs").innerHTML=[["","All"],["Live","Live"],["In Progress","In progress"],["Completed","Completed"]].map(([k,l])=>`<button class="tab ${fStatus===k?"on":""}" onclick="fStatus='${k}';render()">${l}<b>${cnt(k)}</b></button>`).join("");
+  const opt=(id,arr,lab)=>{const c=$(id).value;$(id).innerHTML=`<option value="">${lab}</option>`+arr.map(x=>`<option ${x===c?"selected":""}>${esc(x)}</option>`).join("")};
+  const cats=[...new Set(P.map(p=>p.category).filter(Boolean))].sort();
+  opt("fCat",cats,"All categories");opt("fStack",[...new Set(P.flatMap(p=>p.stack||[]))].sort(),"All stacks");
   $("cats").innerHTML=cats.map(c=>`<option value="${esc(c)}">`).join("");
-  const used=[...new Set(P.flatMap(p=>p.stack||[]))].sort();
-  $("stackF").innerHTML=used.map(s=>`<span class="chip ${fStacks.includes(s)?"on":""}" onclick="tStack(this.textContent)">${esc(s)}</span>`).join("");
-  const q=$("q").value.toLowerCase(),fc=$("fCat").value,so=$("sort").value;
-  const list=P.filter(p=>(!q||[p.title,p.client,p.notes,p.category,...(p.links||[]).map(l=>l.url)].join(" ").toLowerCase().includes(q))&&(!fStatus||p.status===fStatus)&&(!fc||p.category===fc)&&fStacks.every(s=>(p.stack||[]).includes(s)))
+  const q=$("q").value.toLowerCase(),fc=$("fCat").value,fs=$("fStack").value,so=$("sort").value;
+  shown=P.filter(p=>(!q||[p.title,p.client,p.notes,p.category,...(p.links||[]).map(l=>l.url)].join(" ").toLowerCase().includes(q))&&(!fStatus||p.status===fStatus)&&(!fc||p.category===fc)&&(!fs||(p.stack||[]).includes(fs)))
     .sort((a,b)=>so==="date"?(b.date||"").localeCompare(a.date||""):so==="status"?a.status.localeCompare(b.status)||a.title.localeCompare(b.title):a.title.localeCompare(b.title));
-  $("list").innerHTML=list.length?list.map(card).join(""):'<div class="empty">No projects match.</div>';
+  $("count").textContent=shown.length+" of "+P.length+" projects";
+  $("list").innerHTML=shown.length?shown.map(card).join(""):'<div class="empty">No projects match.</div>';
+  [...sel].forEach(id=>{if(!P.some(p=>p.id===id))sel.delete(id)});
+  $("selN").textContent=sel.size+" selected";$("bulk").classList.toggle("show",sel.size>0);
 }
 function card(p){
-  const main=(p.links||[]).find(l=>l.url),h=main?host(main.url):"",col=STATUS[p.status]||"var(--grey)";
-  const extra=(p.links||[]).filter(l=>l.url&&l!==main);
-  return `<div class="card">
+  const ls=(p.links||[]).filter(l=>l.url),isF=l=>/figma\.com/.test(l.url),main=ls.find(l=>!isF(l))||ls[0],h=main?host(main.url):"",col=STATUS[p.status]||"var(--grey)";
+  const extra=ls.filter(l=>l!==main),on=sel.has(p.id);
+  return `<div class="card ${on?"sel":""}">
     <div class="chead">
-      <div class="fav">${h?`<img src="https://www.google.com/s2/favicons?domain=${encodeURIComponent(h)}&sz=64" alt="" onerror="this.replaceWith(document.createTextNode('${esc(p.title[0]||"?").toUpperCase()}'))">`:esc((p.title[0]||"?").toUpperCase())}</div>
+      <input type="checkbox" class="cb" ${on?"checked":""} onchange="tSel('${p.id}')" title="Select">
       <div class="ctitle"><h2 title="${esc(p.title)}">${esc(p.title)}</h2><p>${esc(p.client||"—")}</p></div>
       <span class="badge"><i style="background:${col}"></i>${esc(p.status)}</span>
     </div>
-    ${main?`<a class="url" href="${esc(main.url)}" target="_blank" rel="noopener">${I.link}<span>${esc(h+new URL(main.url).pathname.replace(/\/$/,""))}</span></a>`:""}
-    ${extra.length?`<div class="chips">${extra.map(l=>`<a class="chip" style="text-decoration:none" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label||host(l.url))} ↗</a>`).join("")}</div>`:""}
+    ${main?`<a class="url" href="${esc(main.url)}" target="_blank" rel="noopener">${h?`<img src="https://www.google.com/s2/favicons?domain=${encodeURIComponent(h)}&sz=32" width="14" height="14" alt="" onerror="this.remove()">`:""}<span>${esc(h+new URL(main.url).pathname.replace(/\/$/,""))}</span></a>`:""}
+    ${extra.length?`<div class="flinks">${extra.map(l=>`<a class="flink" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label||host(l.url))} ↗</a>`).join("")}</div>`:""}
     ${p.notes?`<p class="notes">${esc(p.notes)}</p>`:""}
-    <div class="chips">${(p.stack||[]).map(s=>`<span class="chip">${esc(s)}</span>`).join("")}</div>
     <div class="cfoot">
-      <span class="cat">${esc(p.category||"")}${p.date?" · "+esc(p.date):""}</span>
-      ${main?`<button class="ico" title="Copy link" onclick="copyLink('${esc(main.url)}')">${I.copy}</button>`:""}
-      ${main?`<a class="ico" title="Open site" href="${esc(main.url)}" target="_blank" rel="noopener">${I.open}</a>`:""}
+      <div class="chips" style="margin-right:auto">${(p.stack||[]).map(s=>`<span class="chip">${esc(s)}</span>`).join("")}</div>
+      ${main?`<button class="ico" title="Copy link" onclick="copyLink('${esc(main.url)}')">${I.copy}</button><a class="ico" title="Open site" href="${esc(main.url)}" target="_blank" rel="noopener">${I.open}</a>`:""}
       <button class="ico" title="Edit" onclick="openForm('${p.id}')">${I.edit}</button>
       <button class="ico danger" title="Delete" onclick="del('${p.id}')">${I.del}</button>
     </div>
   </div>`;
 }
-function copyLink(u){(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>toast("Link copied"),()=>{const t=document.createElement("textarea");t.value=u;document.body.appendChild(t);t.select();try{document.execCommand("copy");toast("Link copied")}catch(e){toast(u)}t.remove()})}
-function tStack(s){fStacks=fStacks.includes(s)?fStacks.filter(x=>x!==s):[...fStacks,s];render()}
+const sel=new Set();let shown=[];
+function tSel(id){sel.has(id)?sel.delete(id):sel.add(id);render()}
+function selAll(){shown.forEach(p=>sel.add(p.id));render()}
+function bulkCopy(withFigma){const out=[];data.projects.filter(p=>sel.has(p.id)).forEach(p=>(p.links||[]).filter(l=>l.url&&(withFigma||!/figma\.com/.test(l.url))).slice(0,withFigma?99:1).forEach(l=>out.push(l.url)));copyText(out.join("\n"),out.length+" links copied")}
+function copyText(t,msg){(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast(msg),()=>{const a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();try{document.execCommand("copy");toast(msg)}catch(e){toast("Copy failed")}a.remove()})}
+function copyLink(u){copyText(u,"Link copied")}
 function drawPick(){$("stackPick").innerHTML=allStacks().map(s=>`<span class="chip ${picked.includes(s)?"on":""}" onclick="toggle(this.textContent)">${esc(s)}</span>`).join("")}
 function toggle(s){picked=picked.includes(s)?picked.filter(x=>x!==s):[...picked,s];drawPick()}
 function addStack(){const v=$("newStack").value.trim();if(!v)return;if(!data.stacks.includes(v))data.stacks.push(v);if(!picked.includes(v))picked.push(v);$("newStack").value="";drawPick()}
